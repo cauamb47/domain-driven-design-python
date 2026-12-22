@@ -1,12 +1,15 @@
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 
+from app.authentication._user import _User
+
 
 app = FastAPI(title="track-money", version="0.1.0")
 
 @app.get("/health")
 async def health_check():
-    return JSONResponse({"status": "ok"})
+    user = _User(name='Test User', email='teste@teste.com', password='testpassword')
+    return JSONResponse({"status": user.hashed_password})
 
 
 
