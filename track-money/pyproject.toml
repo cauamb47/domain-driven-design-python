@@ -3,20 +3,12 @@ name = "track-money"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "'cauamb47'", email = "'caua5810@gmail.com'" }
-]
 requires-python = ">=3.13"
 dependencies = [
-    "passlib[bcrypt]>=1.9.6",
-    "psycopg2-binary>=2.9.13",
+    "fastapi>=0.116.1",
+    "passlib[bcrypt]>=1.7.4",
+    "psycopg2-binary>=2.9.10",
     "python-jose>=3.5.0",
-    "sqlalchemy>=2.1.10",
+    "sqlalchemy>=2.0.43",
+    "uvicorn>=0.35.0",
 ]
-
-[project.scripts]
-track-money = "track_money:main"
-
-[build-system]
-requires = ["uv_build>=0.14.0,<0.15.0"]
-build-backend = "uv_build"
