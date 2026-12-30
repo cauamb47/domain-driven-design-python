@@ -1,6 +1,6 @@
 from fastapi import APIRouter
 
-from app.authentication._post_user import post_user
+from app.authentication._register_user import post_user
 
 user_router = APIRouter()
 
